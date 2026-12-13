@@ -5000,6 +5000,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bearish",
       "displacement_atr": 1.0357142857142851,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-11T12:00:00Z",
       "id": "ADAUSDT-4H-bearish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -5013,7 +5014,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "ADAUSDT",
       "timeframe": "4H",
       "top": 0.1262
@@ -7678,6 +7679,60 @@
       "symbol": "AKEUSDT",
       "timeframe": "4H",
       "top": 0.0006343
+    },
+    "AKEUSDT-4H-bearish-2026-12-12T16:00:00Z-2026-12-13T12:00:00Z": {
+      "atr": 4.198499999999999e-05,
+      "bos_time": "2026-12-13T12:00:00Z",
+      "bottom": 0.0005455,
+      "created_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "fractal_time": "2026-12-12T12:00:00Z",
+      "id": "AKEUSDT-4H-bearish-2026-12-12T16:00:00Z-2026-12-13T12:00:00Z",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-12T16:00:00Z",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
+      "symbol": "AKEUSDT",
+      "timeframe": "4H",
+      "top": 0.0005983
+    },
+    "AKEUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 4.307499999999999e-05,
+      "bos_level": 0.0005149,
+      "bottom": 0.0005566,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0864770748694128,
+      "fractal_time": "2026-12-11T00:00:00Z",
+      "id": "AKEUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "AKEUSDT",
+      "timeframe": "4H",
+      "top": 0.0005729
     },
     "AKEUSDT-4H-bullish-2026-10-19T16:00:00Z-forming": {
       "atr": 0.0019665000000000004,
@@ -13210,6 +13265,32 @@
       "touch_candle_at": "2026-11-29T18:16:00+00:00",
       "touched_at": "2026-11-29T18:17:00+00:00"
     },
+    "APTUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.007860000000000002,
+      "bos_level": 0.3297,
+      "bottom": 0.336,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.450381679389308,
+      "fractal_time": "2026-12-12T08:00:00Z",
+      "id": "APTUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "APTUSDT",
+      "timeframe": "4H",
+      "top": 0.3445
+    },
     "APTUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-18T00:00:00Z": {
       "atr": 0.021134999999999998,
       "bos_time": "2026-09-18T00:00:00Z",
@@ -16985,6 +17066,32 @@
       "timeframe": "4H",
       "top": 1.999
     },
+    "ARUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.040500000000000036,
+      "bos_level": 1.894,
+      "bottom": 1.909,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.7037037037037064,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "ARUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "ARUSDT",
+      "timeframe": "4H",
+      "top": 1.963
+    },
     "ARUSDT-4H-bullish-2026-10-11T00:00:00Z-forming": {
       "atr": 0.1302000000000001,
       "bos_level": 4.252,
@@ -18445,6 +18552,32 @@
       "symbol": "ASTERUSDT",
       "timeframe": "4H",
       "top": 0.5016
+    },
+    "ASTERUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0066499999999999945,
+      "bos_level": 0.3871,
+      "bottom": 0.3989,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.263157894736846,
+      "fractal_time": "2026-12-12T08:00:00Z",
+      "id": "ASTERUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "ASTERUSDT",
+      "timeframe": "4H",
+      "top": 0.4038
     },
     "ASTERUSDT-4H-bullish-2026-09-20T12:00:00Z-forming": {
       "atr": 0.016300000000000002,
@@ -20292,6 +20425,32 @@
       "symbol": "ATOMUSDT",
       "timeframe": "4H",
       "top": 1.03
+    },
+    "ATOMUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.01889999999999995,
+      "bos_level": 0.974,
+      "bottom": 0.995,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.6402116402116458,
+      "fractal_time": "2026-12-06T08:00:00Z",
+      "id": "ATOMUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "ATOMUSDT",
+      "timeframe": "4H",
+      "top": 1.006
     },
     "ATOMUSDT-4H-bullish-2026-08-01T16:00:00Z-2026-10-09T16:00:00Z": {
       "atr": 0.06514999999999996,
@@ -24301,6 +24460,32 @@
       "timeframe": "4H",
       "top": 0.6235
     },
+    "AXSUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.010264999999999986,
+      "bos_level": 0.5015,
+      "bottom": 0.5104,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0423770092547548,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "AXSUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "AXSUSDT",
+      "timeframe": "4H",
+      "top": 0.5181
+    },
     "AXSUSDT-4H-bullish-2026-08-30T20:00:00Z-2026-09-18T00:00:00Z": {
       "atr": 0.019720000000000005,
       "bos_time": "2026-09-18T00:00:00Z",
@@ -25377,6 +25562,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.1633109619686826,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T04:00:00Z",
       "id": "AXSUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -25390,7 +25576,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "AXSUSDT",
       "timeframe": "4H",
       "top": 0.508
@@ -32141,6 +32327,32 @@
       "touch_candle_at": "2026-12-09T14:39:00+00:00",
       "touched_at": "2026-12-09T14:40:00+00:00"
     },
+    "BNBUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 6.642000000000001,
+      "bos_level": 447.53,
+      "bottom": 453.21,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.5085817524841971,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "BNBUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "BNBUSDT",
+      "timeframe": "4H",
+      "top": 459.85
+    },
     "BNBUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-16T20:00:00Z": {
       "atr": 9.180000000000017,
       "bos_time": "2026-09-16T20:00:00Z",
@@ -36215,6 +36427,32 @@
       "timeframe": "4H",
       "top": 60987.2
     },
+    "BTCUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 862.5199999999993,
+      "bos_level": 47375.0,
+      "bottom": 47945.0,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0768445949079484,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "BTCUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "BTCUSDT",
+      "timeframe": "4H",
+      "top": 48733.5
+    },
     "BTCUSDT-4H-bullish-2026-09-20T00:00:00Z-2026-09-21T08:00:00Z": {
       "atr": 975.3849999999999,
       "bos_time": "2026-09-21T08:00:00Z",
@@ -39568,28 +39806,58 @@
       "timeframe": "4H",
       "top": 0.02633
     },
-    "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-forming": {
-      "atr": 0.0006880000000000005,
-      "bos_level": 0.02752,
+    "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-2026-12-13T08:00:00Z": {
+      "atr": 0.0008725000000000007,
+      "bos_time": "2026-12-13T08:00:00Z",
       "bottom": 0.02631,
-      "created_at": "2026-12-13T00:00:00Z",
-      "detected_at": "2026-12-13T00:00:00Z",
+      "created_at": "2026-12-13T08:00:00Z",
       "direction": "bullish",
-      "displacement_atr": 1.1046511627906974,
       "fractal_time": "2026-12-12T00:00:00Z",
-      "id": "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-forming",
+      "id": "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-2026-12-13T08:00:00Z",
       "notifications": {
+        "approach": false,
         "confirmed": false,
-        "forming": true
+        "new": true,
+        "touch": false
       },
       "ob_time": "2026-12-12T16:00:00Z",
       "reasons": [
-        "opposite base candle",
-        "bullish displacement",
-        "BOS pending"
+        "BOS",
+        "FVG",
+        "strong BOS",
+        "compact zone"
       ],
-      "stage": "forming",
-      "status": "forming",
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
+      "symbol": "CFXUSDT",
+      "timeframe": "4H",
+      "top": 0.02664
+    },
+    "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-2026-12-13T12:00:00Z": {
+      "atr": 0.0010290000000000006,
+      "bos_time": "2026-12-13T12:00:00Z",
+      "bottom": 0.02631,
+      "created_at": "2026-12-13T12:00:00Z",
+      "direction": "bullish",
+      "fractal_time": "2026-12-10T04:00:00Z",
+      "id": "CFXUSDT-4H-bullish-2026-12-12T16:00:00Z-2026-12-13T12:00:00Z",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-12T16:00:00Z",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "strong BOS",
+        "compact zone"
+      ],
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
       "symbol": "CFXUSDT",
       "timeframe": "4H",
       "top": 0.02664
@@ -40588,6 +40856,32 @@
       "timeframe": "4H",
       "top": 0.007269
     },
+    "CHZUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.00015069999999999998,
+      "bos_level": 0.006761,
+      "bottom": 0.006888,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.2873258128732565,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "CHZUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "CHZUSDT",
+      "timeframe": "4H",
+      "top": 0.006985
+    },
     "CHZUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-17T16:00:00Z": {
       "atr": 0.00031399999999999993,
       "bos_time": "2026-09-17T16:00:00Z",
@@ -41555,32 +41849,6 @@
       "symbol": "CHZUSDT",
       "timeframe": "4H",
       "top": 0.006821
-    },
-    "CHZUSDT-4H-bullish-2026-12-12T20:00:00Z-forming": {
-      "atr": 0.0001715,
-      "bos_level": 0.007032,
-      "bottom": 0.006761,
-      "created_at": "2026-12-13T00:00:00Z",
-      "detected_at": "2026-12-13T00:00:00Z",
-      "direction": "bullish",
-      "displacement_atr": 1.0145772594752218,
-      "fractal_time": "2026-12-12T12:00:00Z",
-      "id": "CHZUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
-      "notifications": {
-        "confirmed": false,
-        "forming": true
-      },
-      "ob_time": "2026-12-12T20:00:00Z",
-      "reasons": [
-        "opposite base candle",
-        "bullish displacement",
-        "BOS pending"
-      ],
-      "stage": "forming",
-      "status": "forming",
-      "symbol": "CHZUSDT",
-      "timeframe": "4H",
-      "top": 0.006872
     },
     "COMPUSDT-4H-bearish-2026-09-08T08:00:00Z-2026-09-15T04:00:00Z": {
       "atr": 0.29900000000000004,
@@ -44693,6 +44961,32 @@
       "top": 0.04058,
       "touch_candle_at": "2026-11-30T03:05:00+00:00",
       "touched_at": "2026-11-30T03:06:00+00:00"
+    },
+    "CROUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0005389999999999985,
+      "bos_level": 0.03221,
+      "bottom": 0.03352,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 2.541743970315399,
+      "fractal_time": "2026-12-13T12:00:00Z",
+      "id": "CROUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "CROUSDT",
+      "timeframe": "4H",
+      "top": 0.0339
     },
     "CROUSDT-4H-bullish-2026-10-07T12:00:00Z-forming": {
       "atr": 0.0014384999999999982,
@@ -48422,6 +48716,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.0378057820607847,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T04:00:00Z",
       "id": "DASHUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -48435,7 +48730,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "DASHUSDT",
       "timeframe": "4H",
       "top": 28.38
@@ -52516,6 +52811,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.007352941176473,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T04:00:00Z",
       "id": "DOTUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -52529,7 +52825,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "DOTUSDT",
       "timeframe": "4H",
       "top": 0.5405
@@ -62462,7 +62758,7 @@
       "last_price": 0.3561,
       "notifications": {
         "approach": false,
-        "confirmed": false,
+        "confirmed": true,
         "new": true,
         "touch": true
       },
@@ -62475,12 +62771,38 @@
       ],
       "score": 4,
       "stage": "confirmed",
-      "status": "touched",
+      "status": "confirmed",
       "symbol": "ETHFIUSDT",
       "timeframe": "4H",
       "top": 0.3644,
       "touch_candle_at": "2026-12-13T02:26:00+00:00",
       "touched_at": "2026-12-13T02:27:00+00:00"
+    },
+    "ETHFIUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.010134999999999995,
+      "bos_level": 0.3393,
+      "bottom": 0.3541,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 2.2496299950666008,
+      "fractal_time": "2026-12-12T16:00:00Z",
+      "id": "ETHFIUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "ETHFIUSDT",
+      "timeframe": "4H",
+      "top": 0.3741
     },
     "ETHFIUSDT-4H-bullish-2026-10-06T00:00:00Z-2026-10-06T16:00:00Z": {
       "atr": 0.02280500000000001,
@@ -62930,6 +63252,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.315669255367746,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T12:00:00Z",
       "id": "ETHFIUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -62943,7 +63266,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "ETHFIUSDT",
       "timeframe": "4H",
       "top": 0.344
@@ -69372,6 +69695,32 @@
       "timeframe": "4H",
       "top": 1.541e-05
     },
+    "FLOKIUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 2.485000000000001e-07,
+      "bos_level": 1.395e-05,
+      "bottom": 1.412e-05,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.2877263581488942,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "FLOKIUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "FLOKIUSDT",
+      "timeframe": "4H",
+      "top": 1.431e-05
+    },
     "FLOKIUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-17T12:00:00Z": {
       "atr": 5.365000000000001e-07,
       "bos_time": "2026-09-17T12:00:00Z",
@@ -72580,6 +72929,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.5442561205273102,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "GALAUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -72593,7 +72943,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "GALAUSDT",
       "timeframe": "4H",
       "top": 0.001124
@@ -74572,6 +74922,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.05188005711566,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "GRAMUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -74585,7 +74936,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "GRAMUSDT",
       "timeframe": "4H",
       "top": 0.7786
@@ -75237,6 +75588,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bearish",
       "displacement_atr": 1.1972964274219502,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-11T04:00:00Z",
       "id": "GRASSUSDT-4H-bearish-2026-12-12T16:00:00Z-forming",
       "notifications": {
@@ -75250,7 +75602,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "GRASSUSDT",
       "timeframe": "4H",
       "top": 0.3411
@@ -78402,6 +78754,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.4141414141414166,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-11T16:00:00Z",
       "id": "GRTUSDT-4H-bullish-2026-12-12T16:00:00Z-forming",
       "notifications": {
@@ -78415,7 +78768,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "GRTUSDT",
       "timeframe": "4H",
       "top": 0.01423
@@ -86220,6 +86573,32 @@
       "timeframe": "4H",
       "top": 0.07485
     },
+    "IMXUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0015015000000000015,
+      "bos_level": 0.06912,
+      "bottom": 0.06978,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0789210789210755,
+      "fractal_time": "2026-12-12T16:00:00Z",
+      "id": "IMXUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "IMXUSDT",
+      "timeframe": "4H",
+      "top": 0.0708
+    },
     "IMXUSDT-4H-bullish-2026-08-19T00:00:00Z-2026-09-19T08:00:00Z": {
       "atr": 0.0034869999999999983,
       "bos_time": "2026-09-19T08:00:00Z",
@@ -88776,6 +89155,32 @@
       "symbol": "INJUSDT",
       "timeframe": "4H",
       "top": 5.157
+    },
+    "INJUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.12144999999999997,
+      "bos_level": 4.811,
+      "bottom": 4.838,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0045286125977761,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "INJUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "INJUSDT",
+      "timeframe": "4H",
+      "top": 4.949
     },
     "INJUSDT-4H-bullish-2026-09-16T16:00:00Z-2026-09-18T08:00:00Z": {
       "atr": 0.2178,
@@ -94280,6 +94685,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.4005123825789894,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T04:00:00Z",
       "id": "JUPUSDT-4H-bullish-2026-12-12T08:00:00Z-forming",
       "notifications": {
@@ -94293,7 +94699,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "JUPUSDT",
       "timeframe": "4H",
       "top": 0.1958
@@ -94306,6 +94712,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.830863121185703,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T20:00:00Z",
       "id": "JUPUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -94319,7 +94726,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "JUPUSDT",
       "timeframe": "4H",
       "top": 0.1941
@@ -95383,6 +95790,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.2953367875647679,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T00:00:00Z",
       "id": "KMNOUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -95396,7 +95804,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "KMNOUSDT",
       "timeframe": "4H",
       "top": 0.01829
@@ -95409,6 +95817,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.5915915915915895,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T00:00:00Z",
       "id": "KMNOUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -95422,7 +95831,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "KMNOUSDT",
       "timeframe": "4H",
       "top": 0.01834
@@ -98557,6 +98966,32 @@
       "symbol": "LDOUSDT",
       "timeframe": "4H",
       "top": 0.1995
+    },
+    "LDOUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.003650000000000005,
+      "bos_level": 0.1848,
+      "bottom": 0.1867,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.2876712328767133,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "LDOUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "LDOUSDT",
+      "timeframe": "4H",
+      "top": 0.1907
     },
     "LDOUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-18T00:00:00Z": {
       "atr": 0.009680000000000003,
@@ -103388,33 +103823,6 @@
       "timeframe": "4H",
       "top": 2.5589
     },
-    "LITUSDT-4H-bullish-2026-12-09T08:00:00Z-forming": {
-      "atr": 0.08131499999999998,
-      "bos_level": 1.9354,
-      "bottom": 1.7551,
-      "created_at": "2026-12-09T20:00:00Z",
-      "detected_at": "2026-12-09T20:00:00Z",
-      "direction": "bullish",
-      "displacement_atr": 1.4683637705220436,
-      "expired_at": "2026-12-11T03:28:26.272551+00:00",
-      "fractal_time": "2026-12-09T12:00:00Z",
-      "id": "LITUSDT-4H-bullish-2026-12-09T08:00:00Z-forming",
-      "notifications": {
-        "confirmed": false,
-        "forming": true
-      },
-      "ob_time": "2026-12-09T08:00:00Z",
-      "reasons": [
-        "opposite base candle",
-        "bullish displacement",
-        "BOS pending"
-      ],
-      "stage": "forming",
-      "status": "expired",
-      "symbol": "LITUSDT",
-      "timeframe": "4H",
-      "top": 1.8096
-    },
     "LITUSDT-4H-bullish-2026-12-12T16:00:00Z-forming": {
       "atr": 0.08278,
       "bos_level": 2.0654,
@@ -103423,6 +103831,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.5366030442135805,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T12:00:00Z",
       "id": "LITUSDT-4H-bullish-2026-12-12T16:00:00Z-forming",
       "notifications": {
@@ -103436,7 +103845,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "LITUSDT",
       "timeframe": "4H",
       "top": 1.9712
@@ -106012,6 +106421,34 @@
       "timeframe": "4H",
       "top": 0.05189
     },
+    "MANAUSDT-4H-bearish-2026-12-10T04:00:00Z-2026-12-13T12:00:00Z": {
+      "atr": 0.0007299999999999994,
+      "bos_time": "2026-12-13T12:00:00Z",
+      "bottom": 0.05064,
+      "created_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "fractal_time": "2026-12-09T16:00:00Z",
+      "id": "MANAUSDT-4H-bearish-2026-12-10T04:00:00Z-2026-12-13T12:00:00Z",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-10T04:00:00Z",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
+      "symbol": "MANAUSDT",
+      "timeframe": "4H",
+      "top": 0.05142
+    },
     "MANAUSDT-4H-bearish-2026-12-12T00:00:00Z-2026-12-12T16:00:00Z": {
       "atr": 0.0008999999999999998,
       "bos_time": "2026-12-12T16:00:00Z",
@@ -106041,6 +106478,58 @@
       "symbol": "MANAUSDT",
       "timeframe": "4H",
       "top": 0.05085
+    },
+    "MANAUSDT-4H-bearish-2026-12-13T00:00:00Z-forming": {
+      "atr": 0.0007994999999999995,
+      "bos_level": 0.04309,
+      "bottom": 0.04955,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0006253908692966,
+      "fractal_time": "2026-12-05T12:00:00Z",
+      "id": "MANAUSDT-4H-bearish-2026-12-13T00:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T00:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "MANAUSDT",
+      "timeframe": "4H",
+      "top": 0.04992
+    },
+    "MANAUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0007639999999999994,
+      "bos_level": 0.04309,
+      "bottom": 0.04962,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.047120418848171,
+      "fractal_time": "2026-12-05T12:00:00Z",
+      "id": "MANAUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "MANAUSDT",
+      "timeframe": "4H",
+      "top": 0.05008
     },
     "MANAUSDT-4H-bullish-2026-09-19T12:00:00Z-forming": {
       "atr": 0.0016994999999999996,
@@ -107508,6 +107997,32 @@
       "timeframe": "4H",
       "top": 0.1744
     },
+    "METUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.004255,
+      "bos_level": 0.1517,
+      "bottom": 0.1586,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.3160987074030603,
+      "fractal_time": "2026-12-06T16:00:00Z",
+      "id": "METUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "METUSDT",
+      "timeframe": "4H",
+      "top": 0.1612
+    },
     "METUSDT-4H-bullish-2026-10-13T00:00:00Z-forming": {
       "atr": 0.019855000000000005,
       "bos_level": 0.4023,
@@ -108529,7 +109044,7 @@
       "last_price": 0.007159,
       "notifications": {
         "approach": false,
-        "confirmed": false,
+        "confirmed": true,
         "new": true,
         "touch": true,
         "touch_suppressed": "historical"
@@ -108543,7 +109058,7 @@
       ],
       "score": 4,
       "stage": "confirmed",
-      "status": "touched",
+      "status": "confirmed",
       "symbol": "MONUSDT",
       "timeframe": "4H",
       "top": 0.008037,
@@ -108970,6 +109485,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bullish",
       "displacement_atr": 3.4660271782573946,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T04:00:00Z",
       "id": "MONUSDT-4H-bullish-2026-12-12T08:00:00Z-forming",
       "notifications": {
@@ -108983,7 +109499,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "MONUSDT",
       "timeframe": "4H",
       "top": 0.006243
@@ -110365,6 +110881,32 @@
       "symbol": "MORPHOUSDT",
       "timeframe": "4H",
       "top": 1.2075
+    },
+    "MORPHOUSDT-4H-bullish-2026-12-13T00:00:00Z-forming": {
+      "atr": 0.035415000000000016,
+      "bos_level": 1.3467,
+      "bottom": 1.2807,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bullish",
+      "displacement_atr": 1.5445432726245927,
+      "fractal_time": "2026-12-13T04:00:00Z",
+      "id": "MORPHOUSDT-4H-bullish-2026-12-13T00:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T00:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bullish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "MORPHOUSDT",
+      "timeframe": "4H",
+      "top": 1.287
     },
     "NEARUSDT-4H-bearish-2026-09-21T00:00:00Z-forming": {
       "atr": 0.2339,
@@ -113761,6 +114303,32 @@
       "timeframe": "4H",
       "top": 1.422
     },
+    "NEOUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.025200000000000035,
+      "bos_level": 1.338,
+      "bottom": 1.363,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0317460317460225,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "NEOUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "NEOUSDT",
+      "timeframe": "4H",
+      "top": 1.378
+    },
     "NEOUSDT-4H-bullish-2026-09-16T12:00:00Z-2026-09-18T12:00:00Z": {
       "atr": 0.04834999999999996,
       "bos_time": "2026-09-18T12:00:00Z",
@@ -115004,6 +115572,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.121495327102803,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "NEOUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -115017,7 +115586,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "NEOUSDT",
       "timeframe": "4H",
       "top": 1.355
@@ -115462,6 +116031,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bearish",
       "displacement_atr": 1.0151872603951653,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-11-09T04:00:00Z",
       "id": "NIGHTUSDT-4H-bearish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -115475,7 +116045,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "NIGHTUSDT",
       "timeframe": "4H",
       "top": 0.039827
@@ -117493,6 +118063,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.0399999999999971,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T04:00:00Z",
       "id": "OKBUSDT-4H-bullish-2026-12-12T16:00:00Z-forming",
       "notifications": {
@@ -117506,7 +118077,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "OKBUSDT",
       "timeframe": "4H",
       "top": 86.03
@@ -127139,28 +127710,30 @@
       "timeframe": "4H",
       "top": 3.8286
     },
-    "PIEVERSEUSDT-4H-bullish-2026-12-12T20:00:00Z-forming": {
-      "atr": 0.22494999999999998,
-      "bos_level": 4.9146,
+    "PIEVERSEUSDT-4H-bullish-2026-12-12T20:00:00Z-2026-12-13T12:00:00Z": {
+      "atr": 0.2615,
+      "bos_time": "2026-12-13T12:00:00Z",
       "bottom": 4.2416,
-      "created_at": "2026-12-13T00:00:00Z",
-      "detected_at": "2026-12-13T00:00:00Z",
+      "created_at": "2026-12-13T12:00:00Z",
       "direction": "bullish",
-      "displacement_atr": 1.2985107801733702,
-      "fractal_time": "2026-12-12T04:00:00Z",
-      "id": "PIEVERSEUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
+      "fractal_time": "2026-12-11T12:00:00Z",
+      "id": "PIEVERSEUSDT-4H-bullish-2026-12-12T20:00:00Z-2026-12-13T12:00:00Z",
       "notifications": {
+        "approach": false,
         "confirmed": false,
-        "forming": true
+        "new": true,
+        "touch": false
       },
       "ob_time": "2026-12-12T20:00:00Z",
       "reasons": [
-        "opposite base candle",
-        "bullish displacement",
-        "BOS pending"
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
       ],
-      "stage": "forming",
-      "status": "forming",
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
       "symbol": "PIEVERSEUSDT",
       "timeframe": "4H",
       "top": 4.2997
@@ -128566,21 +129139,21 @@
       "timeframe": "4H",
       "top": 0.04855
     },
-    "PIUSDT-4H-bullish-2026-12-12T20:00:00Z-forming": {
-      "atr": 0.0015490000000000005,
-      "bos_level": 0.05433,
-      "bottom": 0.05213,
-      "created_at": "2026-12-13T00:00:00Z",
-      "detected_at": "2026-12-13T00:00:00Z",
+    "PIUSDT-4H-bullish-2026-12-13T08:00:00Z-forming": {
+      "atr": 0.0017590000000000006,
+      "bos_level": 0.06313,
+      "bottom": 0.056,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
       "direction": "bullish",
-      "displacement_atr": 1.1878631375080657,
-      "fractal_time": "2026-12-12T16:00:00Z",
-      "id": "PIUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
+      "displacement_atr": 3.4621944286526416,
+      "fractal_time": "2026-12-13T12:00:00Z",
+      "id": "PIUSDT-4H-bullish-2026-12-13T08:00:00Z-forming",
       "notifications": {
         "confirmed": false,
         "forming": true
       },
-      "ob_time": "2026-12-12T20:00:00Z",
+      "ob_time": "2026-12-13T08:00:00Z",
       "reasons": [
         "opposite base candle",
         "bullish displacement",
@@ -128590,7 +129163,7 @@
       "status": "forming",
       "symbol": "PIUSDT",
       "timeframe": "4H",
-      "top": 0.05323
+      "top": 0.05654
     },
     "POLUSDT-4H-bearish-2026-09-21T12:00:00Z-2026-09-23T12:00:00Z": {
       "atr": 0.003747999999999999,
@@ -129711,6 +130284,32 @@
       "top": 0.06322,
       "touch_candle_at": "2026-12-09T14:47:00+00:00",
       "touched_at": "2026-12-09T14:48:00+00:00"
+    },
+    "POLUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0011335000000000015,
+      "bos_level": 0.0605,
+      "bottom": 0.06224,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.4468460520511692,
+      "fractal_time": "2026-12-10T20:00:00Z",
+      "id": "POLUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "POLUSDT",
+      "timeframe": "4H",
+      "top": 0.06313
     },
     "POLUSDT-4H-bullish-2026-09-16T04:00:00Z-2026-09-18T00:00:00Z": {
       "atr": 0.002830999999999999,
@@ -134151,6 +134750,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.2193505632869461,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T12:00:00Z",
       "id": "PUMPUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -134164,7 +134764,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "PUMPUSDT",
       "timeframe": "4H",
       "top": 0.002337
@@ -140185,6 +140785,32 @@
       "symbol": "RAYUSDT",
       "timeframe": "4H",
       "top": 1.2619
+    },
+    "RAYUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.02403499999999994,
+      "bos_level": 1.0918,
+      "bottom": 1.1027,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.285625130018723,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "RAYUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "RAYUSDT",
+      "timeframe": "4H",
+      "top": 1.132
     },
     "RAYUSDT-4H-bullish-2026-10-05T12:00:00Z-forming": {
       "atr": 0.06635500000000005,
@@ -152362,6 +152988,60 @@
       "symbol": "SNXUSDT",
       "timeframe": "4H",
       "top": 0.1191
+    },
+    "SNXUSDT-4H-bearish-2026-12-13T00:00:00Z-forming": {
+      "atr": 0.0028049999999999985,
+      "bos_level": 0.1115,
+      "bottom": 0.1139,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.1051693404634606,
+      "fractal_time": "2026-12-07T12:00:00Z",
+      "id": "SNXUSDT-4H-bearish-2026-12-13T00:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T00:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "SNXUSDT",
+      "timeframe": "4H",
+      "top": 0.1153
+    },
+    "SNXUSDT-4H-bearish-2026-12-13T04:00:00Z-2026-12-13T12:00:00Z": {
+      "atr": 0.002529999999999999,
+      "bos_time": "2026-12-13T12:00:00Z",
+      "bottom": 0.1144,
+      "created_at": "2026-12-13T12:00:00Z",
+      "direction": "bearish",
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "SNXUSDT-4H-bearish-2026-12-13T04:00:00Z-2026-12-13T12:00:00Z",
+      "notifications": {
+        "approach": false,
+        "confirmed": false,
+        "new": true,
+        "touch": false
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "BOS",
+        "FVG",
+        "EMA trend",
+        "compact zone"
+      ],
+      "score": 4,
+      "stage": "confirmed",
+      "status": "armed",
+      "symbol": "SNXUSDT",
+      "timeframe": "4H",
+      "top": 0.116
     },
     "SNXUSDT-4H-bullish-2026-08-19T04:00:00Z-2026-09-23T00:00:00Z": {
       "atr": 0.007000000000000002,
@@ -165046,6 +165726,58 @@
       "timeframe": "4H",
       "top": 0.07167
     },
+    "SYRUPUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0025804999999999973,
+      "bos_level": 0.06593,
+      "bottom": 0.06848,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.3369502034489487,
+      "fractal_time": "2026-12-11T20:00:00Z",
+      "id": "SYRUPUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "SYRUPUSDT",
+      "timeframe": "4H",
+      "top": 0.07062
+    },
+    "SYRUPUSDT-4H-bearish-2026-12-13T12:00:00Z-forming": {
+      "atr": 0.002539999999999997,
+      "bos_level": 0.06593,
+      "bottom": 0.06862,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.5984251968503986,
+      "fractal_time": "2026-12-11T20:00:00Z",
+      "id": "SYRUPUSDT-4H-bearish-2026-12-13T12:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T12:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "SYRUPUSDT",
+      "timeframe": "4H",
+      "top": 0.07123
+    },
     "SYRUPUSDT-4H-bullish-2026-10-11T00:00:00Z-forming": {
       "atr": 0.0061300000000000035,
       "bos_level": 0.2376,
@@ -174458,6 +175190,32 @@
       "timeframe": "4H",
       "top": 0.29819
     },
+    "TRXUSDT-4H-bullish-2026-12-13T08:00:00Z-forming": {
+      "atr": 0.0016934999999999923,
+      "bos_level": 0.28525,
+      "bottom": 0.27435,
+      "created_at": "2026-12-13T12:00:00Z",
+      "detected_at": "2026-12-13T12:00:00Z",
+      "direction": "bullish",
+      "displacement_atr": 1.3167995276055624,
+      "fractal_time": "2026-12-04T12:00:00Z",
+      "id": "TRXUSDT-4H-bullish-2026-12-13T08:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T08:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bullish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "TRXUSDT",
+      "timeframe": "4H",
+      "top": 0.27538
+    },
     "UBUSDT-4H-bearish-2026-10-12T16:00:00Z-forming": {
       "atr": 0.004008000000000002,
       "bos_level": 0.11944,
@@ -175847,6 +176605,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.9490521327014194,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "UBUSDT-4H-bullish-2026-12-12T08:00:00Z-forming",
       "notifications": {
@@ -175860,7 +176619,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "UBUSDT",
       "timeframe": "4H",
       "top": 0.07168
@@ -175873,6 +176632,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 2.8292410714285756,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "UBUSDT-4H-bullish-2026-12-12T12:00:00Z-forming",
       "notifications": {
@@ -175886,7 +176646,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "UBUSDT",
       "timeframe": "4H",
       "top": 0.0708
@@ -175899,6 +176659,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.669729587818327,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "UBUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -175912,7 +176673,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "UBUSDT",
       "timeframe": "4H",
       "top": 0.07373
@@ -177646,6 +178407,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.7775467775467757,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-10T12:00:00Z",
       "id": "UNIUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -177659,7 +178421,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "UNIUSDT",
       "timeframe": "4H",
       "top": 3.808
@@ -180568,6 +181330,32 @@
       "symbol": "VIRTUALUSDT",
       "timeframe": "4H",
       "top": 0.2678
+    },
+    "VIRTUALUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.006599999999999997,
+      "bos_level": 0.2583,
+      "bottom": 0.2633,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.030303030303035,
+      "fractal_time": "2026-12-12T20:00:00Z",
+      "id": "VIRTUALUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "VIRTUALUSDT",
+      "timeframe": "4H",
+      "top": 0.2681
     },
     "VIRTUALUSDT-4H-bullish-2026-10-19T12:00:00Z-forming": {
       "atr": 0.015380000000000022,
@@ -184710,6 +185498,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.037037037037038,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "WIFUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -184723,7 +185512,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "WIFUSDT",
       "timeframe": "4H",
       "top": 0.1123
@@ -186760,6 +187549,7 @@
       "detected_at": "2026-12-13T00:00:00Z",
       "direction": "bullish",
       "displacement_atr": 1.015625000000002,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-12T00:00:00Z",
       "id": "WLDUSDT-4H-bullish-2026-12-12T20:00:00Z-forming",
       "notifications": {
@@ -186773,7 +187563,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "WLDUSDT",
       "timeframe": "4H",
       "top": 0.2014
@@ -189709,6 +190499,32 @@
       "symbol": "XLMUSDT",
       "timeframe": "4H",
       "top": 0.12462
+    },
+    "XLMUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.0028924999999999984,
+      "bos_level": 0.12224,
+      "bottom": 0.12364,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.0198789974070859,
+      "fractal_time": "2026-12-12T16:00:00Z",
+      "id": "XLMUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "XLMUSDT",
+      "timeframe": "4H",
+      "top": 0.12611
     },
     "XLMUSDT-4H-bullish-2026-09-02T08:00:00Z-2026-09-21T08:00:00Z": {
       "atr": 0.005555000000000003,
@@ -195497,6 +196313,7 @@
       "detected_at": "2026-12-12T20:00:00Z",
       "direction": "bearish",
       "displacement_atr": 1.0991304347826083,
+      "expired_at": "2026-12-13T17:36:31.782472+00:00",
       "fractal_time": "2026-12-11T12:00:00Z",
       "id": "ZECUSDT-4H-bearish-2026-12-12T08:00:00Z-forming",
       "notifications": {
@@ -195510,7 +196327,7 @@
         "BOS pending"
       ],
       "stage": "forming",
-      "status": "forming",
+      "status": "expired",
       "symbol": "ZECUSDT",
       "timeframe": "4H",
       "top": 749.38
@@ -197176,6 +197993,32 @@
       "symbol": "ZROUSDT",
       "timeframe": "4H",
       "top": 0.6797
+    },
+    "ZROUSDT-4H-bearish-2026-12-13T04:00:00Z-forming": {
+      "atr": 0.023764999999999998,
+      "bos_level": 0.6296,
+      "bottom": 0.6536,
+      "created_at": "2026-12-13T16:00:00Z",
+      "detected_at": "2026-12-13T16:00:00Z",
+      "direction": "bearish",
+      "displacement_atr": 1.4853776562171261,
+      "fractal_time": "2026-12-12T12:00:00Z",
+      "id": "ZROUSDT-4H-bearish-2026-12-13T04:00:00Z-forming",
+      "notifications": {
+        "confirmed": false,
+        "forming": true
+      },
+      "ob_time": "2026-12-13T04:00:00Z",
+      "reasons": [
+        "opposite base candle",
+        "bearish displacement",
+        "BOS pending"
+      ],
+      "stage": "forming",
+      "status": "forming",
+      "symbol": "ZROUSDT",
+      "timeframe": "4H",
+      "top": 0.6703
     },
     "ZROUSDT-4H-bullish-2026-10-05T00:00:00Z-2026-10-05T20:00:00Z": {
       "atr": 0.10439999999999997,
